@@ -1,7 +1,7 @@
 {
     "name": "pxt-dfrobot-gamepad-v4",
-    "version": "0.5.0",
-    "description": "Simple bilingual educational MakeCode extension for DFRobot GamePad V4.0 and BBC micro:bit V2",
+    "version": "0.5.4",
+    "description": "Educational MakeCode extension for DFRobot GamePad V4.0 and BBC micro:bit V2. Supports joystick, seven buttons and adjustable vibration strength. English and Polish.",
     "dependencies": {
         "core": "*",
         "radio": "*",
