@@ -1,7 +1,7 @@
 /**
  * DFRobot GamePad V4.0
  * MakeCode extension for micro:bit V2
- * Version 0.3.3
+ * Version 0.3.5
  *
  * English / Polish localization
  */
@@ -30,16 +30,20 @@ namespace dfGamepad {
         //% block="B"
         B = 1,
 
-        //% block="C"
+        //% block="Backward"
+        //% block.loc.pl="Tył"
         C = 2,
 
-        //% block="D"
+        //% block="Right"
+        //% block.loc.pl="Prawo"
         D = 3,
 
-        //% block="E"
+        //% block="Forward"
+        //% block.loc.pl="Przód"
         E = 4,
 
-        //% block="F"
+        //% block="Left"
+        //% block.loc.pl="Lewo"
         F = 5,
 
         //% block="Z"
@@ -305,13 +309,13 @@ namespace dfGamepad {
     let debounceTime = 30
 
     let buttonPins: DigitalPin[] = [
-        DigitalPin.P5,
-        DigitalPin.P11,
-        DigitalPin.P13,
-        DigitalPin.P14,
-        DigitalPin.P15,
-        DigitalPin.P16,
-        DigitalPin.P8
+        DigitalPin.P5,   // A
+        DigitalPin.P11,  // B
+        DigitalPin.P13,  // C - Backward
+        DigitalPin.P14,  // D - Right
+        DigitalPin.P15,  // E - Forward
+        DigitalPin.P16,  // F - Left
+        DigitalPin.P8    // Z
     ]
 
     let stableState: boolean[] = [
@@ -350,6 +354,7 @@ namespace dfGamepad {
 
     /**
      * Initialize gamepad buttons.
+     * The micro:bit LED display remains available.
      */
     //% block="initialize buttons"
     //% block.loc.pl="inicjalizuj przyciski"
@@ -360,10 +365,11 @@ namespace dfGamepad {
             return
         }
 
-        // P5 and P11 share connections with LED matrix
-        led.enable(false)
+        // The LED display remains available.
+        // P5 and P11 share onboard A and B buttons.
 
         for (let i = 0; i < 7; i++) {
+
             pins.setPull(buttonPins[i], PinPullMode.PullUp)
 
             let state = readButton(i)

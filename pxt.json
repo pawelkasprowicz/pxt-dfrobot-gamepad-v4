@@ -1,6 +1,7 @@
 {
     "name": "pxt-dfrobot-gamepad-v4",
-    "description": "MakeCode extension for DFRobot GamePad V4.0 and BBC micro:bit V2",
+    "version": "0.5.0",
+    "description": "Simple bilingual educational MakeCode extension for DFRobot GamePad V4.0 and BBC micro:bit V2",
     "dependencies": {
         "core": "*",
         "radio": "*",
@@ -9,7 +10,6 @@
     "files": [
         "README.md",
         "gamepad.ts",
-        "gamepadRadio.ts",
         "main.blocks",
         "main.ts",
         "_locales/pl/gamepad-strings.json"

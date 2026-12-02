@@ -26,9 +26,9 @@
     "dfGamepad.ButtonEvent.Released|block": "zwolniono",
     "dfGamepad.GamepadButton.A|block": "A",
     "dfGamepad.GamepadButton.B|block": "B",
-    "dfGamepad.GamepadButton.C|block": "C",
-    "dfGamepad.GamepadButton.D|block": "D",
-    "dfGamepad.GamepadButton.E|block": "E",
-    "dfGamepad.GamepadButton.F|block": "F",
+    "dfGamepad.GamepadButton.C|block": "Tył",
+    "dfGamepad.GamepadButton.D|block": "Prawo",
+    "dfGamepad.GamepadButton.E|block": "Przód",
+    "dfGamepad.GamepadButton.F|block": "Lewo",
     "dfGamepad.GamepadButton.Z|block": "Z"
 }
